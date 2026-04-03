@@ -1,0 +1,16 @@
+{
+  "folders": [
+    "F:/Series/[Kids]"
+  ],
+  "port": 7474,
+  "extensions": [
+    ".mp4",
+    ".mkv",
+    ".avi",
+    ".mov",
+    ".webm",
+    ".m4v",
+    ".mpg",
+    ".mpeg"
+  ]
+}
